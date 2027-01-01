@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.adysoftware.cadenzia",
+    "sha256_cert_fingerprints": [
+      "DC:7A:54:F0:E0:71:29:E6:4C:C6:36:5D:72:28:2B:61:B4:11:4B:F4:70:3D:E4:AA:4B:04:70:F3:96:1F:24:E1",
+      "27:3B:F5:8F:52:12:D1:C2:C2:54:1A:1B:85:92:C6:91:85:0D:09:03:37:3F:DD:59:6E:BD:9C:02:11:D4:08:4D"
+    ]
+  }
+}]
